@@ -31,17 +31,20 @@ The following features will be added and/or finished in Alchemy Earth before tea
 ### Outside Contributions
 The following contributions from external dev teams will also be merged in Alchemy LTS this quarter:
 
-- **Bounties Network Integration** Edson Ayllon (@edsonayllon)
+- **[Standard Bounties Integration](https://github.com/daostack/alchemy/pull/1102)** by Edson Ayllon <br/>
   Ability for DAOs to place bounties on the Bounties Network.
 
-- **Signal Scheme** - Ape Unit
+- **[Signal Scheme](https://github.com/daostack/Ecosystem/blob/master/proposals/signal-scheme-mvp-proposal.md)** by Ape Unit <br/>
   Scheme for DAOs to edit their own appearances, missions, and other states
 
-- **Proposal Template**  - dOrg
+- **[Proposal Template](https://github.com/daostack/alchemy/pull/1226)**  by dOrg <br/>
   Add the ability to open a proposal template for a user via embedding its pre-filled-out contents within the URL's parameters
 
-- **DAOcreator Integration** - dOrg
+- **[DAOcreator Integration](https://dorg.tech/#/dao-creator)** by dOrg <br/>
   Alchemy will support launching new DAOs in app itself by integrating DAOcreator
+
+- **[_Prtcl Integration](https://github.com/daostack/Ecosystem/blob/master/proposals/dOrg_Recurring_Funding.md)** by dorg/uPrtcl <br/>
+  Alchemy will feature DAO's mind which will be a wiki-like space.
 
 ### Documentation
 Improve documentation and update it with latest feedback.
